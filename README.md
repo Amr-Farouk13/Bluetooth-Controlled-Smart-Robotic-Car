@@ -101,7 +101,7 @@ The Arduino sends sensor readings through Bluetooth using the following format:
 ## How to Run
 
 1. Connect the Arduino to your computer.
-2. Open `ManualContro_AND_Sensors_Bluetooth.ino` using Arduino IDE.
+2. Open `ManualContro_AND_Sensors.ino` using Arduino IDE.
 3. Install the required libraries.
 4. Select the correct Arduino board and COM port.
 5. Verify and upload the code.
